@@ -52,3 +52,5 @@ public class AllocationsApplication implements SampleApplication {
                 '}';
     }
 }
+
+NEW VERSION CODE
